@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>[Nombre del Curso] - Transforma tu vida hoy</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin:0; padding:0; }
+    header { background:#4A00E0; color:white; text-align:center; padding:50px 20px; }
+    header h1 { font-size:2.5em; }
+    header p { font-size:1.2em; margin-top:10px; }
+    section { padding:50px 20px; max-width:1000px; margin:auto; }
+    .btn { background:#FF9800; color:white; padding:15px 25px; 
+           text-decoration:none; font-weight:bold; border-radius:8px; }
+    .benefits { display:grid; grid-template-columns:1fr 1fr; gap:20px; }
+    .benefit { background:#f9f9f9; padding:20px; border-radius:10px; }
+    footer { background:#222; color:white; text-align:center; padding:30px 20px; }
+  </style>
+</head>
+<body>
+
+  <!-- Hero Section -->
+  <header>
+    <h1>Domina [Tema del Curso] en solo [X semanas]</h1>
+    <p>Aprende con el curso #1 en [nicho], recomendado por miles de estudiantes.</p>
+    <a href="[ENLACE_AFILIADO_HOTMART]" class="btn">Inscribirme Ahora</a>
+  </header>
+
+  <!-- Beneficios -->
+  <section>
+    <h2>¿Qué aprenderás?</h2>
+    <div class="benefits">
+      <div class="benefit">
+        <h3>✅ Paso a paso</h3>
+        <p>Accede a lecciones simples y prácticas para dominar [tema].</p>
+      </div>
+      <div class="benefit">
+        <h3>✅ Resultados rápidos</h3>
+        <p>Aplica lo aprendido desde el primer día y ve resultados reales.</p>
+      </div>
+      <div class="benefit">
+        <h3>✅ Acceso de por vida</h3>
+        <p>Estudia a tu ritmo, desde cualquier dispositivo, sin límite de tiempo.</p>
+      </div>
+      <div class="benefit">
+        <h3>✅ Comunidad privada</h3>
+        <p>Únete a un grupo exclusivo de estudiantes para resolver dudas.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonios -->
+  <section>
+    <h2>Lo que dicen nuestros estudiantes</h2>
+    <p>⭐⭐⭐⭐⭐ “Gracias a este curso ahora tengo ingresos extra cada mes. Totalmente recomendado.” - <i>Ana M.</i></p>
+    <p>⭐⭐⭐⭐⭐ “Explicaciones claras, soporte excelente y resultados desde la primera semana.” - <i>José R.</i></p>
+  </section>
+
+  <!-- CTA Final -->
+  <section style="text-align:center;">
+    <h2>¿Listo para transformar tu vida?</h2>
+    <a href="[ENLACE_AFILIADO_HOTMART]" class="btn">Acceder al Curso Ahora</a>
+  </section>
+
+  <!-- Garantía -->
+  <section>
+    <h2>Garantía 100% sin riesgo</h2>
+    <p>Si en los próximos 7 días no estás satisfecho con el curso, puedes solicitar la devolución completa de tu dinero. Sin preguntas.</p>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 | Llanes & Blanco Services | Todos los derechos reservados</p>
+  </footer>
+
+</body>
+</html>
